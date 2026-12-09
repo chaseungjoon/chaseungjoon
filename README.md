@@ -3,11 +3,11 @@
 ![header](https://capsule-render.vercel.app/api?type=Waving&color=00B4FF&text=➫&fontColor=90D2D8)
 
 
-<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=white"/><img src="https://img.shields.io/badge/c++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"><img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white">
+<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=white"/><img src="https://img.shields.io/badge/c++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"><img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white"><img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white">
 
-<img src="https://img.shields.io/badge/pytorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/><img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/pytorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/><img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/><img src="https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white"/>
 
-<a href="https://huggingface.co/chaseungjoon" target="_blank"><img src="https://img.shields.io/badge/Huggingface-FFD21E?style=for-the-badge&logo=Huggingface&logoColor=white"/></a><a href="https://wandb.ai/cktmdwns" target="_blank"><img src="https://img.shields.io/badge/wandb-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=white"/></a>
+<a href="https://huggingface.co/chaseungjoon" target="_blank"><img src="https://img.shields.io/badge/My Models & Datasets-FFD21E?style=for-the-badge&logo=Huggingface&logoColor=white"/></a>
 
 #
 
@@ -37,9 +37,9 @@
 
 #
 
-### <img src="https://img.shields.io/badge/macos-000000?style=for-the-badge&logo=Apple&logoColor=white"/><img src="https://img.shields.io/badge/ubuntu-E95420?style=for-the-badge&logo=Ubuntu&logoColor=white"/><img src="https://img.shields.io/badge/arch-1793D1?style=for-the-badge&logo=archlinux&logoColor=white"/><img src="https://img.shields.io/badge/zsh-F15A24?style=for-the-badge&logo=zsh&logoColor=white"/><a href="https://github.com/chaseungjoon/config/tree/main/nvim" target="_blank"><img src="https://img.shields.io/badge/Nvim-57A143?style=for-the-badge&logo=neovim&logoColor=white"/></a><a href="https://github.com/chaseungjoon/config/tree/main/tmux" target="_blank"><img src="https://img.shields.io/badge/tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white"/></a>
+### <img src="https://img.shields.io/badge/macos-000000?style=for-the-badge&logo=Apple&logoColor=white"/><img src="https://img.shields.io/badge/ubuntu-E95420?style=for-the-badge&logo=Ubuntu&logoColor=white"/><img src="https://img.shields.io/badge/arch-1793D1?style=for-the-badge&logo=archlinux&logoColor=white"/><a href="https://github.com/chaseungjoon/config/tree/main/nvim" target="_blank"><img src="https://img.shields.io/badge/Nvim-57A143?style=for-the-badge&logo=neovim&logoColor=white"/></a><a href="https://github.com/chaseungjoon/config/tree/main/tmux" target="_blank"><img src="https://img.shields.io/badge/tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white"/></a>
 
-&nbsp; **[Deep RL](https://github.com/WildFirePrediction/ai) &nbsp;  | &nbsp; [Multi Agent Systems](https://github.com/chaseungjoon/multi-agent-kernel) &nbsp; | &nbsp; [World Models](https://github.com/chaseungjoon/latent-physics) &nbsp; |&nbsp;  [Robotics](https://github.com/chaseungjoon/internship-idlab-airo) &nbsp; | &nbsp; [Data Processing](https://huggingface.co/datasets/chaseungjoon/wildfire-korea-episodes-300m)** 
+&nbsp; **[Deep RL](https://github.com/WildFirePrediction/ai) &nbsp;  | &nbsp; [Multi Agent Systems](https://github.com/chaseungjoon/multi-agent-kernel) &nbsp; | &nbsp; [World Models](https://github.com/chaseungjoon/latent-physics) &nbsp; |&nbsp;  [Robotics](https://github.com/chaseungjoon/internship-idlab-airo) &nbsp; | &nbsp; [ML Systems](https://github.com/reflopai/reflop)** 
 
 #
 
