@@ -13,7 +13,7 @@
 
 **Undergraduate Researcher @ [VGI Lab, Seoul National University](https://jaesik.info/lab)**
 
-**Co-Founder & ML Engineer @ [reFLOP AI](https://www.reflopai.com)**
+**Co-Founder & Technical Lead @ [reFLOP AI](https://www.reflopai.com)**
 
 #
 
