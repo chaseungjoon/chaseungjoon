@@ -19,7 +19,7 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/huggingface/transformers-FFD21E?style=for-the-badge&logo=Huggingface&logoColor=white"/>
+<a href="https://github.com/huggingface/transformers" target="_black"><img src="https://img.shields.io/badge/huggingface/transformers-FFD21E?style=for-the-badge&logo=Huggingface&logoColor=white"/></a>
 
 **[#51834](https://github.com/huggingface/transformers/pull/51834) - Optimized Trainer performance**
 
