@@ -7,8 +7,6 @@
 
 <img src="https://img.shields.io/badge/pytorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/><img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/><img src="https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white"/>
 
-<a href="https://huggingface.co/chaseungjoon" target="_blank"><img src="https://img.shields.io/badge/My Models & Datasets-FFD21E?style=for-the-badge&logo=Huggingface&logoColor=white"/></a>
-
 #
 
 🧑‍🎓 **CSE Undergraduate @ [Chung-Ang University](https://cse.cau.ac.kr/main.php)**
@@ -19,29 +17,21 @@
 
 #
 
-<img src="https://img.shields.io/badge/ESSAI-003399?style=for-the-badge&logo=europeanunion&logoColor=yellow"/>  
+<br>
 
-**ESSAI 2026 - Attendee**
+<img src="https://img.shields.io/badge/huggingface/transformers-FFD21E?style=for-the-badge&logo=Huggingface&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/IEEE-00629B?style=for-the-badge&logo=IEEE&logoColor=white"/> 
-
-**RAS Summer School 2026 - Selected Participant**
-
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/> 
-
-**DevDay 2025 - Invited Student**
-
-**DevDay 2023 - Invited Student**
+**[#51834](https://github.com/huggingface/transformers/pull/51834) - Trainer performance optimization**
 
 </div>
 
 #
 
-### <img src="https://img.shields.io/badge/macos-000000?style=for-the-badge&logo=Apple&logoColor=white"/><img src="https://img.shields.io/badge/ubuntu-E95420?style=for-the-badge&logo=Ubuntu&logoColor=white"/><img src="https://img.shields.io/badge/arch-1793D1?style=for-the-badge&logo=archlinux&logoColor=white"/><a href="https://github.com/chaseungjoon/config/tree/main/nvim" target="_blank"><img src="https://img.shields.io/badge/Nvim-57A143?style=for-the-badge&logo=neovim&logoColor=white"/></a><a href="https://github.com/chaseungjoon/config/tree/main/tmux" target="_blank"><img src="https://img.shields.io/badge/tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white"/></a>
+### <img src="https://img.shields.io/badge/macos-000000?style=for-the-badge&logo=Apple&logoColor=white"/><img src="https://img.shields.io/badge/ubuntu-E95420?style=for-the-badge&logo=Ubuntu&logoColor=white"/><a href="https://github.com/chaseungjoon/config/tree/main/nvim" target="_blank"><img src="https://img.shields.io/badge/Nvim-57A143?style=for-the-badge&logo=neovim&logoColor=white"/></a><a href="https://github.com/chaseungjoon/config/tree/main/tmux" target="_blank"><img src="https://img.shields.io/badge/tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white"/></a>
 
 &nbsp; **[Deep RL](https://github.com/WildFirePrediction/ai) &nbsp;  | &nbsp; [Multi Agent Systems](https://github.com/chaseungjoon/multi-agent-kernel) &nbsp; | &nbsp; [World Models](https://github.com/chaseungjoon/latent-physics) &nbsp; |&nbsp;  [Robotics](https://github.com/chaseungjoon/internship-idlab-airo) &nbsp; | &nbsp; [ML Systems](https://github.com/reflopai/reflop)** 
 
-#
+<br>
 
 > I have a website [joon.zip](https://www.joon.zip)
 >
