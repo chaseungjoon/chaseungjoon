@@ -29,7 +29,7 @@
 
 ### <img src="https://img.shields.io/badge/macos-000000?style=for-the-badge&logo=Apple&logoColor=white"/><img src="https://img.shields.io/badge/ubuntu-E95420?style=for-the-badge&logo=Ubuntu&logoColor=white"/><a href="https://github.com/chaseungjoon/config/tree/main/nvim" target="_blank"><img src="https://img.shields.io/badge/Nvim-57A143?style=for-the-badge&logo=neovim&logoColor=white"/></a><a href="https://github.com/chaseungjoon/config/tree/main/tmux" target="_blank"><img src="https://img.shields.io/badge/tmux-1BB91F?style=for-the-badge&logo=tmux&logoColor=white"/></a>
 
-&nbsp; **[Deep RL](https://github.com/WildFirePrediction/ai) &nbsp;  | &nbsp; [Multi Agent Systems](https://github.com/chaseungjoon/multi-agent-kernel) &nbsp; | &nbsp; [World Models](https://github.com/chaseungjoon/latent-physics) &nbsp; |&nbsp;  [Robotics](https://github.com/chaseungjoon/internship-idlab-airo) &nbsp; | &nbsp; [ML Systems](https://github.com/reflopai/reflop)** 
+&nbsp; **[Deep RL](https://github.com/WildFirePrediction/ai) &nbsp;  | &nbsp; [World Models](https://github.com/chaseungjoon/latent-physics) &nbsp; |&nbsp;  [Robotics](https://github.com/chaseungjoon/internship-idlab-airo) &nbsp; | &nbsp; [ML Systems](https://github.com/reflopai/reflop)** | &nbsp; [Multi Agent Systems](https://github.com/chaseungjoon/multi-agent-kernel) &nbsp;
 
 <br>
 
